@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  # This legacy Create React App project uses react-scripts 4 / webpack 4.
+  # Pin Node 16 to avoid OpenSSL incompatibilities with newer Node releases.
+  NODE_VERSION = "16.20.2"
